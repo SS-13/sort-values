@@ -1,0 +1,42 @@
+{
+  "exportDate": "2026-04-11",
+  "version": "1.0",
+  "reviewId": "test-0411-001",
+  "categoryRanking": [
+    { "rank": 1, "id": "inborn", "name": "与生俱来" },
+    { "rank": 2, "id": "cultivated", "name": "培养而成" },
+    { "rank": 3, "id": "earned", "name": "奋斗所得" },
+    { "rank": 4, "id": "lasting", "name": "长期相伴" }
+  ],
+  "categoryItemsOrder": {
+    "inborn": ["健康", "外表", "聪明", "年龄"],
+    "cultivated": ["家庭", "教育", "职业", "专长"],
+    "earned": ["财富", "权力", "地位", "名声"],
+    "lasting": ["朋友", "信仰", "志趣", "社团"]
+  },
+  "itemRanking": [
+    { "rank": 1, "name": "健康", "category": "" },
+    { "rank": 2, "name": "家庭", "category": "" },
+    { "rank": 3, "name": "朋友", "category": "" },
+    { "rank": 4, "name": "信仰", "category": "" },
+    { "rank": 5, "name": "外表", "category": "" },
+    { "rank": 6, "name": "教育", "category": "" },
+    { "rank": 7, "name": "财富", "category": "" },
+    { "rank": 8, "name": "聪明", "category": "" },
+    { "rank": 9, "name": "职业", "category": "" },
+    { "rank": 10, "name": "志趣", "category": "" },
+    { "rank": 11, "name": "权力", "category": "" },
+    { "rank": 12, "name": "社团", "category": "" },
+    { "rank": 13, "name": "地位", "category": "" },
+    { "rank": 14, "name": "名声", "category": "" },
+    { "rank": 15, "name": "专长", "category": "" },
+    { "rank": 16, "name": "年龄", "category": "" }
+  ],
+  "meanings": {},
+  "top3": ["健康", "家庭", "朋友"],
+  "questions": {
+    "survive": "健康",
+    "happy": "朋友",
+    "myself": "信仰"
+  }
+}
